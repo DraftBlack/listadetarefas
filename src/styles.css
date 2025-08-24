@@ -1,0 +1,15 @@
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Inter', sans-serif; /* Define a fonte Inter para todo o corpo */
+    background-color: #e0ffe0; /* Cor de fundo pastel verde para a página inteira */
+   /* min-height: 100vh;  Garante que o corpo ocupe a altura total da viewport */
+    display: flex; /* Habilita flexbox para o corpo */
+    justify-content: center; /* Centraliza o conteúdo horizontalmente */
+    align-items: center; /* Centraliza o conteúdo verticalmente */
+}
+img {
+    width: 3rem; /* Tamanho da imagem */
+    height: 3rem; /* Tamanho da imagem */
+    object-fit: contain; /* Garante que a imagem se ajuste sem cortar */
+}

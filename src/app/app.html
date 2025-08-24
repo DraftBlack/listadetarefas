@@ -1,0 +1,14 @@
+<h1>
+  <img src="logo.png" />To Do List - Aula Caixaverso Dev FrontEnd
+</h1>
+<app-info [totalTarefas]='tarefas.length' [totalConcluidas]='concluidas'></app-info>
+<app-add (tarefaAdicionada)="adicionaTarefa($event)"></app-add><hr>
+<div class="body-group">
+  <div *ngFor="let tarefa of tarefas">
+    <app-list (tarefaDeletada)="atualizaTarefas($event)" 
+      (tarefaConcluida)="concluiTarefa($event)"
+      [id]='tarefa.id' [descricao]="tarefa.descricao">
+  </app-list>
+  </div>
+  
+</div>

@@ -1,0 +1,17 @@
+<div class="input-group">
+    <input
+        type="text"
+        placeholder="Digite uma nova tarefa para Adicionar"
+        class="input-field"
+        #novaTarefa
+        (keyup.enter)="addTarefa(novaTarefa)"
+        (keyup)="0" >
+    <button
+        class="add-button"
+        (click)="addTarefa(novaTarefa)"
+        [disabled]="!novaTarefa.value.trim()"
+        title="Adiciona uma Nova Tarefa"
+    >
+      <img class="add-icon-png" src="add.png" />
+    </button>
+</div>

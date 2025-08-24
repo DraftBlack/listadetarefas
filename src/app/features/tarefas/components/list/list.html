@@ -1,0 +1,16 @@
+
+<div class="lista-group" >
+    
+    <input type="text" class="lista-field"  value="{{descricao}}" [class.lista-field-disable]="concluida" readonly/>  
+    <button class="del-button" (click)='delTarefa()' title="Exclui a Tarefa">
+      <img class="del-icon-png" src="del.png" />
+      </button>
+
+ 
+    <button class="check-button" (click)='checkTarefa()' [class.lista-field-disable]="concluida">
+      <img class="check-icon-png" src="check.png" title="Marca a Tarefa como Concluída"/>
+    </button>
+        
+        
+    
+</div>

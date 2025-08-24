@@ -1,0 +1,13 @@
+
+/* Estilos para o contêiner principal dos componentes */
+.body-group {
+ 
+    align-items: center; /* Centraliza os itens filhos (componentes) horizontalmente */
+    gap: 1.5rem; /* Espaçamento entre os componentes (app-info, app-add, app-list) */
+    padding: 2rem; /* Espaçamento interno para o grupo de componentes */
+    background-color: #f0fff0; /* Fundo do grupo em verde pastel bem claro */
+    border-radius: 1rem; /* Cantos arredondados para o contêiner principal */
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15); /* Sombra suave e mais pronunciada */
+    width: 100%; /* Ocupa a largura total disponível */
+    box-sizing: border-box; /* Inclui padding na largura e altura total */
+}

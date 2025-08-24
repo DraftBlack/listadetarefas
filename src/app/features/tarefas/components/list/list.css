@@ -1,0 +1,95 @@
+.lista-group {
+    display: flex; /* Usa flexbox para alinhar input e botão */
+    align-items: center; /* Centraliza verticalmente */
+    width: 100%;
+    margin-top:10px;
+    max-width: 600px; /* Largura máxima para desktop */
+    background-color: #f0fff0; /* Fundo do "input box" em verde pastel bem claro */
+    border: 1px solid #c0e0c0; /* Borda do "input box" em verde pastel sutil */
+    border-radius: 0.75rem; /* Cantos arredondados para o grupo */
+    padding-right: 0.5rem; /* Espaço para o botão dentro do grupo */
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1); /* Sombra suave e mais clara */
+    overflow: hidden; /* Garante que nada transborde do contêiner arredondado */
+}
+
+/* Estilos para o campo de entrada de texto real */
+.lista-field {
+    flex-grow: 1; /* Permite que o input preencha o espaço disponível */
+    padding: 0.75rem 1rem;
+    border: none; /* Remove a borda individual do input */
+    background-color: transparent; /* Fundo transparente para o input */
+    outline: none; /* Remove o contorno padrão ao focar */
+    padding-right: 0; /* Remove o padding direito padrão para o input */
+    pointer-events: none;
+}
+.lista-field::placeholder {
+    color: #90b090; /* Cor do placeholder em verde médio */
+}
+.lista-field-disable {
+    background-color: rgb(221, 208, 208); 
+    pointer-events: none;
+    cursor: none;
+    opacity: 50%;
+
+}
+
+/* Estilos para o botão com ícone */
+.del-button {
+     padding: 0.5rem;
+    background-color: #8fd18f; /* Cor de fundo do botão em verde pastel */
+    color: white; /* Cor do ícone (branco para contraste) */
+    border: none;
+    border-radius: 0.5rem; /* Cantos arredondados para o botão */
+    cursor: pointer;
+    display: flex; /* Para centralizar o SVG */
+    justify-content: center;
+    align-items: center;
+    transition: background-color 0.2s ease-in-out, transform 0.1s ease-in-out; /* Transições suaves */
+    width: 2rem; /* Largura fixa para o botão de ícone */
+    height: 2rem; /* Altura fixa para o botão de ícone */
+}
+.del-button:hover {
+    background-color: #7cb87c; /* Cor mais escura ao passar o mouse */
+    transform: translateY(-1px); /* Leve levantamento */
+}
+.del-button:active {
+    background-color: #6aa06a; /* Cor ainda mais escura ao clicar */
+    transform: translateY(0); /* Retorna à posição original */
+}
+/* Estilos para a imagem PNG dentro do botão */
+.del-icon-png {
+    width: 1.5rem; /* Tamanho da imagem */
+    height: 1.5rem; /* Tamanho da imagem */
+    object-fit: contain; /* Garante que a imagem se ajuste sem cortar */
+}
+
+/* Estilos para o botão com ícone */
+.check-button {
+    margin-left: 0.2rem;
+    padding: 0.5rem; /* Padding igual em todos os lados para um botão quadrado */
+    background-color: #8fd18f; /* Cor de fundo do botão em verde pastel */
+    color: white; /* Cor do ícone (branco para contraste) */
+    border: none;
+    border-radius: 0.5rem; /* Cantos arredondados para o botão */
+    cursor: pointer;
+    display: flex; /* Para centralizar o SVG */
+    justify-content: center;
+    align-items: center;
+    transition: background-color 0.2s ease-in-out, transform 0.1s ease-in-out; /* Transições suaves */
+    width: 2rem; /* Largura fixa para o botão de ícone */
+    height: 2rem; /* Altura fixa para o botão de ícone */
+}
+.check-button:hover {
+    background-color: #7cb87c; /* Cor mais escura ao passar o mouse */
+    transform: translateY(-1px); /* Leve levantamento */
+}
+.check-button:active {
+    background-color: #6aa06a; /* Cor ainda mais escura ao clicar */
+    transform: translateY(0); /* Retorna à posição original */
+}
+/* Estilos para a imagem PNG dentro do botão */
+.check-icon-png {
+    width: 1.5rem; /* Tamanho da imagem */
+    height: 1.5rem; /* Tamanho da imagem */
+    object-fit: contain; /* Garante que a imagem se ajuste sem cortar */
+}
